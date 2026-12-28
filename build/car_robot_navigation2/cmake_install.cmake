@@ -1,8 +1,8 @@
-# Install script for directory: /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2
+# Install script for directory: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_navigation2
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2")
+  set(CMAKE_INSTALL_PREFIX "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -44,18 +44,18 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE DIRECTORY FILES
-    "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2/launch"
-    "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2/config"
-    "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2/maps"
+    "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_navigation2/launch"
+    "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_navigation2/config"
+    "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_navigation2/maps"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/car_robot_navigation2")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/car_robot_navigation2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/car_robot_navigation2")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/car_robot_navigation2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -63,7 +63,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2/environment" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_environment_hooks/ament_prefix_path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2/environment" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_environment_hooks/ament_prefix_path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -71,42 +71,42 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2/environment" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_environment_hooks/path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2/environment" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_environment_hooks/path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_environment_hooks/local_setup.bash")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_environment_hooks/local_setup.bash")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_environment_hooks/local_setup.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_environment_hooks/local_setup.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_environment_hooks/local_setup.zsh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_environment_hooks/local_setup.zsh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_environment_hooks/local_setup.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_environment_hooks/local_setup.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_environment_hooks/package.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_environment_hooks/package.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_index/share/ament_index/resource_index/packages/car_robot_navigation2")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_index/share/ament_index/resource_index/packages/car_robot_navigation2")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2/cmake" TYPE FILE FILES
-    "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_core/car_robot_navigation2Config.cmake"
-    "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/ament_cmake_core/car_robot_navigation2Config-version.cmake"
+    "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_core/car_robot_navigation2Config.cmake"
+    "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/ament_cmake_core/car_robot_navigation2Config-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_robot_navigation2" TYPE FILE FILES "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_navigation2/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -117,5 +117,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

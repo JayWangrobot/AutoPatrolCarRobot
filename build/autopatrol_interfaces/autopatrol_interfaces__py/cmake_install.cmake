@@ -1,8 +1,8 @@
-# Install script for directory: /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces/autopatrol_interfaces__py
+# Install script for directory: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces/autopatrol_interfaces__py
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces")
+  set(CMAKE_INSTALL_PREFIX "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/autopatrol_interfaces")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

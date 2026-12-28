@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_description
+CMAKE_SOURCE_DIR = /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_description
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description
+CMAKE_BINARY_DIR = /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_description
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_description /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_description /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_description /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_description /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_description /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_description /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_description/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/uninstall.dir/depend
 

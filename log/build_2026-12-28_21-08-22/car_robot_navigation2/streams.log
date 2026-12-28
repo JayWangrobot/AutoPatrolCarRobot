@@ -1,0 +1,51 @@
+[0.241s] Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2
+[0.285s] -- The C compiler identification is GNU 11.4.0
+[0.335s] -- The CXX compiler identification is GNU 11.4.0
+[0.341s] -- Detecting C compiler ABI info
+[0.404s] -- Detecting C compiler ABI info - done
+[0.411s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.411s] -- Detecting C compile features
+[0.412s] -- Detecting C compile features - done
+[0.414s] -- Detecting CXX compiler ABI info
+[0.487s] -- Detecting CXX compiler ABI info - done
+[0.493s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.493s] -- Detecting CXX compile features
+[0.494s] -- Detecting CXX compile features - done
+[0.496s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.628s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.710s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.777s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.778s] -- Added test 'lint_cmake' to check CMake code style
+[0.778s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.779s] -- Added test 'xmllint' to check XML markup files
+[0.781s] -- Configuring done
+[0.784s] -- Generating done
+[0.785s] -- Build files have been written to: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2
+[0.790s] Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2
+[0.791s] Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2 -- -j16 -l16
+[0.842s] Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2 -- -j16 -l16
+[0.843s] Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2
+[0.851s] -- Install configuration: ""
+[0.851s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/launch
+[0.851s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/launch/navigation2.launch.py
+[0.851s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/config
+[0.851s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/config/nav2_params.yaml
+[0.852s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/maps
+[0.852s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/maps/room.yaml
+[0.852s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/maps/room.pgm
+[0.853s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/ament_index/resource_index/package_run_dependencies/car_robot_navigation2
+[0.853s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/ament_index/resource_index/parent_prefix_path/car_robot_navigation2
+[0.853s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/environment/ament_prefix_path.sh
+[0.853s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/environment/ament_prefix_path.dsv
+[0.853s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/environment/path.sh
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/environment/path.dsv
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/local_setup.bash
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/local_setup.sh
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/local_setup.zsh
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/local_setup.dsv
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/package.dsv
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/ament_index/resource_index/packages/car_robot_navigation2
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/cmake/car_robot_navigation2Config.cmake
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/cmake/car_robot_navigation2Config-version.cmake
+[0.854s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_navigation2/share/car_robot_navigation2/package.xml
+[0.867s] Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_navigation2

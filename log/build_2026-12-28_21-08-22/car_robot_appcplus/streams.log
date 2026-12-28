@@ -1,0 +1,79 @@
+[0.241s] Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_appcplus -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus
+[0.286s] -- The C compiler identification is GNU 11.4.0
+[0.334s] -- The CXX compiler identification is GNU 11.4.0
+[0.340s] -- Detecting C compiler ABI info
+[0.403s] -- Detecting C compiler ABI info - done
+[0.410s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.411s] -- Detecting C compile features
+[0.411s] -- Detecting C compile features - done
+[0.414s] -- Detecting CXX compiler ABI info
+[0.482s] -- Detecting CXX compiler ABI info - done
+[0.487s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.487s] -- Detecting CXX compile features
+[0.488s] -- Detecting CXX compile features - done
+[0.490s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.619s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.704s] -- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)
+[0.743s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.748s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.756s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.766s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.780s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.819s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.822s] -- Found rmw_cyclonedds_cpp: 1.3.6 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.839s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.847s] -- Looking for pthread.h
+[0.920s] -- Looking for pthread.h - found
+[0.921s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.988s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.988s] -- Found Threads: TRUE  
+[1.042s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[1.063s] -- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.143s] -- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)
+[1.179s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.254s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.254s] -- Configured cppcheck include dirs: 
+[1.254s] -- Configured cppcheck exclude dirs and/or files: 
+[1.254s] -- Added test 'lint_cmake' to check CMake code style
+[1.255s] -- Added test 'uncrustify' to check C / C++ code style
+[1.255s] -- Configured uncrustify additional arguments: 
+[1.255s] -- Added test 'xmllint' to check XML markup files
+[1.256s] -- Configuring done
+[1.272s] -- Generating done
+[1.278s] -- Build files have been written to: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus
+[1.289s] Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_appcplus -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus
+[1.291s] Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus -- -j16 -l16
+[1.338s] [ 33%] [32mBuilding CXX object CMakeFiles/tf_listener.dir/src/tf_listener.cpp.o[0m
+[1.339s] [ 33%] [32mBuilding CXX object CMakeFiles/waypoint_navigation.dir/src/waypoint_navigation.cpp.o[0m
+[1.339s] [ 50%] [32mBuilding CXX object CMakeFiles/nav_to_pose.dir/src/nav_to_pose.cpp.o[0m
+[4.344s] [ 66%] [32m[1mLinking CXX executable tf_listener[0m
+[4.473s] [ 66%] Built target tf_listener
+[6.569s] [ 83%] [32m[1mLinking CXX executable nav_to_pose[0m
+[6.620s] [100%] [32m[1mLinking CXX executable waypoint_navigation[0m
+[6.789s] [100%] Built target nav_to_pose
+[6.835s] [100%] Built target waypoint_navigation
+[6.845s] Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus -- -j16 -l16
+[6.846s] Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus
+[6.852s] -- Install configuration: ""
+[6.852s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/lib/car_robot_appcplus/tf_listener
+[6.853s] -- Set runtime path of "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/lib/car_robot_appcplus/tf_listener" to ""
+[6.853s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/lib/car_robot_appcplus/nav_to_pose
+[6.855s] -- Set runtime path of "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/lib/car_robot_appcplus/nav_to_pose" to ""
+[6.855s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/lib/car_robot_appcplus/waypoint_navigation
+[6.857s] -- Set runtime path of "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/lib/car_robot_appcplus/waypoint_navigation" to ""
+[6.857s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/ament_index/resource_index/package_run_dependencies/car_robot_appcplus
+[6.857s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/ament_index/resource_index/parent_prefix_path/car_robot_appcplus
+[6.857s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/environment/ament_prefix_path.sh
+[6.857s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/environment/ament_prefix_path.dsv
+[6.858s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/environment/path.sh
+[6.858s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/environment/path.dsv
+[6.858s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/local_setup.bash
+[6.858s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/local_setup.sh
+[6.858s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/local_setup.zsh
+[6.858s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/local_setup.dsv
+[6.859s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/package.dsv
+[6.859s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/ament_index/resource_index/packages/car_robot_appcplus
+[6.859s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/cmake/car_robot_appcplusConfig.cmake
+[6.859s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/cmake/car_robot_appcplusConfig-version.cmake
+[6.859s] -- Installing: /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/install/car_robot_appcplus/share/car_robot_appcplus/package.xml
+[6.861s] Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus

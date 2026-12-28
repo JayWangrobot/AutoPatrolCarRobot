@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_interfaces
+CMAKE_SOURCE_DIR = /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/autopatrol_interfaces
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces
+CMAKE_BINARY_DIR = /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces
 
 # Utility rule file for autopatrol_interfaces__py.
 
@@ -87,8 +87,8 @@ rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typ
 rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/rosidl_generator_py/resource/_srv_pkg_typesupport_entry_point.c.em
 rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/rosidl_generator_py/resource/_srv.py.em
 rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/autopatrol_interfaces/srv/SpeechText.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
-	cd /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces/autopatrol_interfaces__py && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
+	cd /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces/autopatrol_interfaces__py && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
 rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c: rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c
@@ -120,10 +120,10 @@ autopatrol_interfaces__py/CMakeFiles/autopatrol_interfaces__py.dir/build: autopa
 .PHONY : autopatrol_interfaces__py/CMakeFiles/autopatrol_interfaces__py.dir/build
 
 autopatrol_interfaces__py/CMakeFiles/autopatrol_interfaces__py.dir/clean:
-	cd /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces/autopatrol_interfaces__py && $(CMAKE_COMMAND) -P CMakeFiles/autopatrol_interfaces__py.dir/cmake_clean.cmake
+	cd /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces/autopatrol_interfaces__py && $(CMAKE_COMMAND) -P CMakeFiles/autopatrol_interfaces__py.dir/cmake_clean.cmake
 .PHONY : autopatrol_interfaces__py/CMakeFiles/autopatrol_interfaces__py.dir/clean
 
 autopatrol_interfaces__py/CMakeFiles/autopatrol_interfaces__py.dir/depend:
-	cd /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_interfaces /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces/autopatrol_interfaces__py /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces/autopatrol_interfaces__py /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces/autopatrol_interfaces__py/CMakeFiles/autopatrol_interfaces__py.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/autopatrol_interfaces /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces/autopatrol_interfaces__py /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces/autopatrol_interfaces__py /home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/autopatrol_interfaces/autopatrol_interfaces__py/CMakeFiles/autopatrol_interfaces__py.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : autopatrol_interfaces__py/CMakeFiles/autopatrol_interfaces__py.dir/depend
 

@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-e04e2e1a76c860dcbe2c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "car_robot_appcplus",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "car_robot_appcplus_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-car_robot_appcplus_uninstall-e4daaa060a4ec9eae931.json",
+					"name" : "car_robot_appcplus_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav_to_pose::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav_to_pose-42f9ed5846aaceafb8ec.json",
+					"name" : "nav_to_pose",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tf_listener::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tf_listener-9baf0b23d3518e41ac31.json",
+					"name" : "tf_listener",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-d5920c4cae7d1a4b48d4.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "waypoint_navigation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-waypoint_navigation-89b6c4f9c05d4417ad81.json",
+					"name" : "waypoint_navigation",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/build/car_robot_appcplus",
+		"source" : "/home/robot/find_job/ROS2_learning/ros_ws/AutoPatrolCarRobot/src/car_robot_appcplus"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
