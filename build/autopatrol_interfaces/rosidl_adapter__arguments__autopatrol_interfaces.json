@@ -1,0 +1,6 @@
+{
+  "package_name": "autopatrol_interfaces",
+  "non_idl_tuples": [
+    "/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_interfaces:srv/SpeechText.srv"
+  ]
+}

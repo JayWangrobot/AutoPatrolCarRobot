@@ -1,0 +1,410 @@
+[0.105s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--parallel-workers', '2', '--cmake-args', '-DPython3_EXECUTABLE=/usr/bin/python3']
+[0.105s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=['ur_description'], cmake_args=['-DPython3_EXECUTABLE=/usr/bin/python3'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x75f400165540>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x75f40025ac20>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x75f40025ac20>>)
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.262s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'ignore_ament_install'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extensions ['colcon_pkg']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'colcon_pkg'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extensions ['colcon_meta']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'colcon_meta'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extensions ['ros']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'ros'
+[0.276s] DEBUG:colcon.colcon_core.package_identification:Package 'src/autopatrol_interfaces' with type 'ros.ament_cmake' and name 'autopatrol_interfaces'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ignore'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ignore_ament_install'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['colcon_pkg']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'colcon_pkg'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['colcon_meta']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'colcon_meta'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['ros']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ros'
+[0.277s] DEBUG:colcon.colcon_core.package_identification:Package 'src/autopatrol_robot' with type 'ros.ament_python' and name 'autopatrol_robot'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extension 'ignore_ament_install'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extensions ['colcon_pkg']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extension 'colcon_pkg'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_appcplus) by extension 'ros'
+[0.278s] DEBUG:colcon.colcon_core.package_identification:Package 'src/car_robot_appcplus' with type 'ros.ament_cmake' and name 'car_robot_appcplus'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_description) by extension 'ros'
+[0.279s] DEBUG:colcon.colcon_core.package_identification:Package 'src/car_robot_description' with type 'ros.ament_cmake' and name 'car_robot_description'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extension 'colcon_pkg'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extensions ['colcon_meta']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extension 'colcon_meta'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extensions ['ros']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/car_robot_navigation2) by extension 'ros'
+[0.280s] DEBUG:colcon.colcon_core.package_identification:Package 'src/car_robot_navigation2' with type 'ros.ament_cmake' and name 'car_robot_navigation2'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extension 'ignore'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extension 'ignore_ament_install'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extensions ['colcon_pkg']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extension 'colcon_pkg'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extensions ['colcon_meta']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extension 'colcon_meta'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extensions ['ros']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extension 'ros'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extensions ['cmake', 'python']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extension 'cmake'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extension 'python'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extensions ['python_setup_py']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/images) by extension 'python_setup_py'
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.281s] WARNING:colcon.colcon_core.package_selection:ignoring unknown package 'ur_description' in --allow-overriding
+[0.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.325s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 435 installed packages in /opt/ros/humble
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_args' from command line to '['-DPython3_EXECUTABLE=/usr/bin/python3']'
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.376s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.376s] DEBUG:colcon.colcon_core.verb:Building package 'autopatrol_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DPython3_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_args' from command line to '['-DPython3_EXECUTABLE=/usr/bin/python3']'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_target' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_clean_first' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_force_configure' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'ament_cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.377s] DEBUG:colcon.colcon_core.verb:Building package 'autopatrol_robot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_robot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DPython3_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_robot', 'symlink_install': False, 'test_result_base': None}
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'cmake_args' from command line to '['-DPython3_EXECUTABLE=/usr/bin/python3']'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'cmake_target' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'cmake_clean_cache' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'cmake_clean_first' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'cmake_force_configure' from command line to 'False'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'ament_cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'catkin_cmake_args' from command line to 'None'
+[0.377s] Level 5:colcon.colcon_core.verb:set package 'car_robot_appcplus' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.377s] DEBUG:colcon.colcon_core.verb:Building package 'car_robot_appcplus' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DPython3_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_appcplus', 'symlink_install': False, 'test_result_base': None}
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'cmake_args' from command line to '['-DPython3_EXECUTABLE=/usr/bin/python3']'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'cmake_target' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.378s] DEBUG:colcon.colcon_core.verb:Building package 'car_robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DPython3_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_description', 'symlink_install': False, 'test_result_base': None}
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'cmake_args' from command line to '['-DPython3_EXECUTABLE=/usr/bin/python3']'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'cmake_target' from command line to 'None'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'cmake_clean_first' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'cmake_force_configure' from command line to 'False'
+[0.378s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'ament_cmake_args' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.379s] Level 5:colcon.colcon_core.verb:set package 'car_robot_navigation2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.379s] DEBUG:colcon.colcon_core.verb:Building package 'car_robot_navigation2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DPython3_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2', 'merge_install': False, 'path': '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2', 'symlink_install': False, 'test_result_base': None}
+[0.379s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.380s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.380s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_interfaces' with build type 'ament_cmake'
+[0.380s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_interfaces'
+[0.384s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.385s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.385s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.389s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_robot' with build type 'ament_python'
+[0.389s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_robot', 'ament_prefix_path')
+[0.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/hook/ament_prefix_path.ps1'
+[0.390s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/hook/ament_prefix_path.dsv'
+[0.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/hook/ament_prefix_path.sh'
+[0.391s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.391s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.399s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_interfaces -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces
+[0.702s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_robot'
+[0.702s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.703s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.098s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: install_scripts, alias, install, register, dist_info, bdist_wheel, bdist, bdist_rpm, build_scripts, bdist_egg, install_egg_info, rotate, clean, init_catalog, install_lib, build_ext, install_data, update_catalog, bdist_dumb, build_py, egg_info, compile_catalog, extract_messages, sdist, upload, develop, setopt, check, test, build, saveopts, build_clib, easy_install, symlink_data, upload_docs, install_headers
+[1.101s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_robot': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autopatrol_robot build --build-base /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_robot/build install --record /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_robot/install.log --install-scripts $base/lib/autopatrol_robot --single-version-externally-managed install_data
+[1.373s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_robot' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autopatrol_robot build --build-base /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_robot/build install --record /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_robot/install.log --install-scripts $base/lib/autopatrol_robot --single-version-externally-managed install_data
+[1.376s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot' for CMake module files
+[1.376s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot' for CMake config files
+[1.377s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/lib'
+[1.377s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/bin'
+[1.377s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/lib/pkgconfig/autopatrol_robot.pc'
+[1.377s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/lib/python3.10/site-packages'
+[1.377s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_robot', 'pythonpath')
+[1.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/hook/pythonpath.ps1'
+[1.378s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/hook/pythonpath.dsv'
+[1.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/hook/pythonpath.sh'
+[1.379s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/bin'
+[1.379s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autopatrol_robot)
+[1.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/package.ps1'
+[1.380s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/package.dsv'
+[1.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/package.sh'
+[1.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/package.bash'
+[1.382s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/autopatrol_robot/package.zsh'
+[1.382s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_robot/share/colcon-core/packages/autopatrol_robot)
+[1.383s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_appcplus' with build type 'ament_cmake'
+[1.383s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_appcplus'
+[1.383s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.383s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.391s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_appcplus -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus
+[2.029s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/autopatrol_interfaces -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces
+[2.033s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces -- -j16 -l16
+[2.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_appcplus -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus
+[2.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus -- -j16 -l16
+[4.221s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces -- -j16 -l16
+[4.232s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces
+[4.309s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autopatrol_interfaces)
+[4.310s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/autopatrol_interfaces
+[4.310s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces' for CMake module files
+[4.311s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces' for CMake config files
+[4.312s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_interfaces', 'cmake_prefix_path')
+[4.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.ps1'
+[4.312s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.dsv'
+[4.313s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.sh'
+[4.313s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/lib'
+[4.313s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_interfaces', 'ld_library_path_lib')
+[4.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.ps1'
+[4.314s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.dsv'
+[4.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.sh'
+[4.315s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/bin'
+[4.315s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/lib/pkgconfig/autopatrol_interfaces.pc'
+[4.315s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/lib/python3.10/site-packages'
+[4.315s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/bin'
+[4.316s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.ps1'
+[4.316s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.dsv'
+[4.317s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.sh'
+[4.317s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.bash'
+[4.318s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.zsh'
+[4.318s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/colcon-core/packages/autopatrol_interfaces)
+[4.319s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autopatrol_interfaces)
+[4.319s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces' for CMake module files
+[4.320s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces' for CMake config files
+[4.320s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_interfaces', 'cmake_prefix_path')
+[4.320s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.ps1'
+[4.321s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.dsv'
+[4.321s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.sh'
+[4.322s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/lib'
+[4.322s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_interfaces', 'ld_library_path_lib')
+[4.322s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.ps1'
+[4.323s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.dsv'
+[4.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.sh'
+[4.324s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/bin'
+[4.324s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/lib/pkgconfig/autopatrol_interfaces.pc'
+[4.324s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/lib/python3.10/site-packages'
+[4.324s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/bin'
+[4.325s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.ps1'
+[4.325s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.dsv'
+[4.326s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.sh'
+[4.326s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.bash'
+[4.327s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.zsh'
+[4.327s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/autopatrol_interfaces/share/colcon-core/packages/autopatrol_interfaces)
+[4.327s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_description' with build type 'ament_cmake'
+[4.327s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_description'
+[4.328s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.328s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.336s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_description -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description
+[5.022s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_description -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description
+[5.024s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description -- -j16 -l16
+[5.070s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description -- -j16 -l16
+[5.072s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description
+[5.089s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(car_robot_description)
+[5.090s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description' for CMake module files
+[5.091s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_description
+[5.091s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description' for CMake config files
+[5.091s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_robot_description', 'cmake_prefix_path')
+[5.092s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/hook/cmake_prefix_path.ps1'
+[5.093s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/hook/cmake_prefix_path.dsv'
+[5.093s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/hook/cmake_prefix_path.sh'
+[5.094s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/bin'
+[5.094s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/lib/pkgconfig/car_robot_description.pc'
+[5.094s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/lib/python3.10/site-packages'
+[5.095s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/bin'
+[5.095s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.ps1'
+[5.095s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.dsv'
+[5.096s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.sh'
+[5.096s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.bash'
+[5.096s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.zsh'
+[5.097s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/colcon-core/packages/car_robot_description)
+[5.097s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(car_robot_description)
+[5.098s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description' for CMake module files
+[5.098s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description' for CMake config files
+[5.098s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_robot_description', 'cmake_prefix_path')
+[5.099s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/hook/cmake_prefix_path.ps1'
+[5.099s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/hook/cmake_prefix_path.dsv'
+[5.099s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/hook/cmake_prefix_path.sh'
+[5.100s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/bin'
+[5.100s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/lib/pkgconfig/car_robot_description.pc'
+[5.100s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/lib/python3.10/site-packages'
+[5.101s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/bin'
+[5.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.ps1'
+[5.102s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.dsv'
+[5.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.sh'
+[5.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.bash'
+[5.103s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/car_robot_description/package.zsh'
+[5.103s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_description/share/colcon-core/packages/car_robot_description)
+[5.103s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2' with build type 'ament_cmake'
+[5.103s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2'
+[5.104s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.104s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.112s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2 -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2
+[5.794s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/src/car_robot_navigation2 -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2
+[5.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2 -- -j16 -l16
+[5.843s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2 -- -j16 -l16
+[5.845s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2
+[5.858s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(car_robot_navigation2)
+[5.858s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_navigation2
+[5.858s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2' for CMake module files
+[5.859s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2' for CMake config files
+[5.859s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_robot_navigation2', 'cmake_prefix_path')
+[5.859s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/hook/cmake_prefix_path.ps1'
+[5.860s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/hook/cmake_prefix_path.dsv'
+[5.860s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/hook/cmake_prefix_path.sh'
+[5.860s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/bin'
+[5.860s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/lib/pkgconfig/car_robot_navigation2.pc'
+[5.861s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/lib/python3.10/site-packages'
+[5.861s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/bin'
+[5.861s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.ps1'
+[5.862s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.dsv'
+[5.862s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.sh'
+[5.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.bash'
+[5.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.zsh'
+[5.863s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/colcon-core/packages/car_robot_navigation2)
+[5.864s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(car_robot_navigation2)
+[5.864s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2' for CMake module files
+[5.865s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2' for CMake config files
+[5.865s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_robot_navigation2', 'cmake_prefix_path')
+[5.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/hook/cmake_prefix_path.ps1'
+[5.865s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/hook/cmake_prefix_path.dsv'
+[5.866s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/hook/cmake_prefix_path.sh'
+[5.866s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/bin'
+[5.866s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/lib/pkgconfig/car_robot_navigation2.pc'
+[5.866s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/lib/python3.10/site-packages'
+[5.867s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/bin'
+[5.867s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.ps1'
+[5.868s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.dsv'
+[5.868s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.sh'
+[5.869s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.bash'
+[5.869s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/car_robot_navigation2/package.zsh'
+[5.870s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_navigation2/share/colcon-core/packages/car_robot_navigation2)
+[9.632s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus -- -j16 -l16
+[9.633s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus
+[9.650s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(car_robot_appcplus)
+[9.650s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/build/car_robot_appcplus
+[9.651s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus' for CMake module files
+[9.651s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus' for CMake config files
+[9.651s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_robot_appcplus', 'cmake_prefix_path')
+[9.651s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/hook/cmake_prefix_path.ps1'
+[9.652s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/hook/cmake_prefix_path.dsv'
+[9.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/hook/cmake_prefix_path.sh'
+[9.653s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/lib'
+[9.653s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/bin'
+[9.653s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/lib/pkgconfig/car_robot_appcplus.pc'
+[9.653s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/lib/python3.10/site-packages'
+[9.653s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/bin'
+[9.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.ps1'
+[9.654s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.dsv'
+[9.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.sh'
+[9.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.bash'
+[9.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.zsh'
+[9.655s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/colcon-core/packages/car_robot_appcplus)
+[9.656s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(car_robot_appcplus)
+[9.656s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus' for CMake module files
+[9.656s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus' for CMake config files
+[9.656s] Level 1:colcon.colcon_core.shell:create_environment_hook('car_robot_appcplus', 'cmake_prefix_path')
+[9.657s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/hook/cmake_prefix_path.ps1'
+[9.657s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/hook/cmake_prefix_path.dsv'
+[9.657s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/hook/cmake_prefix_path.sh'
+[9.658s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/lib'
+[9.658s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/bin'
+[9.658s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/lib/pkgconfig/car_robot_appcplus.pc'
+[9.658s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/lib/python3.10/site-packages'
+[9.658s] Level 1:colcon.colcon_core.environment:checking '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/bin'
+[9.658s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.ps1'
+[9.659s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.dsv'
+[9.659s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.sh'
+[9.660s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.bash'
+[9.660s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/car_robot_appcplus/package.zsh'
+[9.660s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/car_robot_appcplus/share/colcon-core/packages/car_robot_appcplus)
+[9.660s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.661s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.661s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[9.661s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.668s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[9.668s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[9.668s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[9.679s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.679s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/local_setup.ps1'
+[9.680s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/_local_setup_util_ps1.py'
+[9.681s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/setup.ps1'
+[9.682s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/local_setup.sh'
+[9.683s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/_local_setup_util_sh.py'
+[9.684s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/setup.sh'
+[9.685s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/local_setup.bash'
+[9.685s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/setup.bash'
+[9.686s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/local_setup.zsh'
+[9.687s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/find_job/ROS2_learning/ros_ws/chapt7_ws/install/setup.zsh'
